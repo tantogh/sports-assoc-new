@@ -21,7 +21,7 @@ export default async function IshikawaPage() {
   return (
     <>
       <div className="max-w-7xl mx-auto px-2 mb-8 lg:px-4">
-        <Title subTitle="TOURNAMENTS" title="石川県パラ(障害者)スポーツ大会" />
+        <Title subTitle="TOURNAMENTS" title="県内大会" />
         {filePaths.map((filePath) => (
           <ArticleHeader key={filePath} baseDir={baseDir} filePath={filePath} />
         ))}

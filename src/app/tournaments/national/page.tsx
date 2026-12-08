@@ -21,7 +21,7 @@ export default async function NationalPage() {
   return (
     <>
       <div className="max-w-7xl mx-auto px-2 mb-8 lg:px-4">
-        <Title subTitle="TOURNAMENTS" title="全国障害者スポーツ大会" />
+        <Title subTitle="TOURNAMENTS" title="全国大会" />
         {filePaths.map((filePath) => (
           <ArticleHeader key={filePath} baseDir={baseDir} filePath={filePath} />
         ))}
