@@ -31,7 +31,7 @@ export const categoryMetadata: Record<string, CategoryMetadata> = {
     url: "/tournaments/ishikawa",
   },
   national: {
-    title: "全国障害者スポーツ大会",
+    title: "全国大会",
     subTitle: "TOURNAMENTS",
     description: "石川県パラスポーツ協会の全国大会ページです。",
     url: "/tournaments/national",
